@@ -1,6 +1,6 @@
 # Hi there! I'm Sathvik Sanka 🤖
 
-## ML Engineer | AI/Data Science | Computer Vision Specialist
+## Machine learning Engineer - MLOps 
 
 Welcome to my GitHub profile! I'm a passionate ML engineer with deep expertise in building intelligent AI systems, particularly in healthcare and computer vision.
 
@@ -114,7 +114,6 @@ I'm a dedicated developer with 5+ ML/DL projects, specializing in:
 I'm excited to collaborate on ML projects and contribute to open-source!
 
 - **LinkedIn**: [Sathvik Sanka](https://linkedin.com/in/sathvik-sanka)
-- **Twitter**: [@sathviksanka11](https://twitter.com/sathviksanka11)
 - **Location**: Cincinnati, Ohio
 
 ---
