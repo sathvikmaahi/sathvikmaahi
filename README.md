@@ -1,8 +1,8 @@
 # Hi there! I'm Sathvik Sanka 🤖
 
-## Machine learning Engineer - MLOps 
+## Gen AI Engineer - ML & Infra  
 
-Welcome to my GitHub profile! I'm a passionate ML engineer with deep expertise in building intelligent AI systems, particularly in healthcare and computer vision.
+Welcome to my GitHub profile! I'm a passionate Gen AI engineer with deep expertise in building intelligent AI systems, particularly in healthcare and computer vision.
 
 ---
 
@@ -114,7 +114,7 @@ I'm a dedicated developer with 5+ ML/DL projects, specializing in:
 I'm excited to collaborate on ML projects and contribute to open-source!
 
 - **LinkedIn**: [Sathvik Sanka](https://linkedin.com/in/sathvik-sanka)
-- **Location**: Cincinnati, Ohio
+- **Location**: Michigan
 
 ---
 
@@ -125,4 +125,4 @@ I'm excited to collaborate on ML projects and contribute to open-source!
 - Discuss ideas and collaborate
 - Share feedback and suggestions
 
-**Last Updated**: November 2025
+**Last Updated**: July 2026
